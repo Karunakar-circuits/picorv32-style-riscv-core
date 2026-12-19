@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270">
+<rect width="900" height="270" fill="white"/><text x="20" y="25" font-size="17">Illustrative execution timeline (not a captured simulator waveform)</text>
+<g font-family="monospace" font-size="13" fill="#222"><text x="20" y="70">clk</text><text x="20" y="110">pc</text><text x="20" y="150">instruction</text><text x="20" y="190">x10</text></g>
+<g stroke="#333" fill="none" stroke-width="2"><path d="M100 60 H140 V45 H180 V60 H220 V45 H260 V60 H300 V45 H340 V60 H380 V45 H420 V60 H460 V45 H500 V60 H540 V45 H580 V60 H620 V45 H660 V60 H700 V45 H740 V60 H780 V45 H820 V60 H860"/>
+<path d="M100 100 H220 V90 H340 V80 H460 V70 H580 V60 H700 V50 H820"/></g>
+<g font-family="monospace" font-size="12" fill="#222"><text x="105" y="125">0000</text><text x="225" y="125">0004</text><text x="345" y="125">0008</text><text x="465" y="125">000C</text><text x="585" y="125">0010</text><text x="705" y="125">0014</text><text x="105" y="165">ADDI</text><text x="225" y="165">ADDI</text><text x="345" y="165">ADD</text><text x="465" y="165">SW</text><text x="585" y="165">LW</text><text x="705" y="165">EBREAK</text><text x="585" y="210">0000000C</text></g>
+</svg>

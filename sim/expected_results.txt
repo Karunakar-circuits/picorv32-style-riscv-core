@@ -1,0 +1,5 @@
+Expected testbench console marker:
+PASS: x10=12; store/load path verified
+
+Expected final debug value: x10 = 0x0000000C
+Expected PC at halt: 0x00000014
